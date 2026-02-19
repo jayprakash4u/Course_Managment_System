@@ -1,0 +1,1140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FullStackprojects\\Online Course Managment System Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\course\\createcourserequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\course\\createcourserequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Migrations\\20260219093611_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Online Course Managment System Api\\Migrations\\20260219093611_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\controllers\\modulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\controllers\\modulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\controllers\\lessoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\controllers\\lessoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\users\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\users\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FullStackprojects\\Online Course Managment System Api\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FullStackprojects\\Online Course Managment System Api\\CourseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CourseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FullStackprojects\\Online Course Managment System Api\\ModuleController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ModuleController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FullStackprojects\\Online Course Managment System Api\\LessonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LessonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FullStackprojects\\Online Course Managment System Api\\EnrollmentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EnrollmentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\courses\\courseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\courses\\courseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\enrollment\\updateenrollmentrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\enrollment\\updateenrollmentrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\enrollment\\createenrollmentrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\enrollment\\createenrollmentrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\lesson\\updatelessonrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\lesson\\updatelessonrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\module\\updatemodulerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\module\\updatemodulerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\module\\createmodulerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\module\\createmodulerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\course\\updatecourserequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\course\\updatecourserequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\courses\\updatecourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\courses\\updatecourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\validators\\users\\updateuserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\validators\\users\\updateuserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\users\\updateuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\users\\updateuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\online course managment system api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\online course managment system api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\implementations\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\implementations\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\implementations\\moduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\implementations\\moduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\implementations\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\implementations\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\implementations\\lessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\implementations\\lessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\implementations\\enrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\implementations\\enrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\implementations\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\implementations\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\interfaces\\ienrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\interfaces\\ienrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\interfaces\\ilessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\interfaces\\ilessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\interfaces\\imoduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\interfaces\\imoduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\services\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\services\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Migrations\\20260217061502_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Online Course Managment System Api\\Migrations\\20260217061502_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\users\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\users\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\courses\\createcourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\courses\\createcourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\enrollments\\updateenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\enrollments\\updateenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\modules\\updatemodulerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\modules\\updatemodulerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\lessons\\updatelessonrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\lessons\\updatelessonrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\enrollments\\enrollmentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\enrollments\\enrollmentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\enrollments\\createenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\enrollments\\createenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\lessons\\lessonresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\lessons\\lessonresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\lessons\\createlessonrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\lessons\\createlessonrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\modules\\moduleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\modules\\moduleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\dtos\\modules\\createmodulerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\dtos\\modules\\createmodulerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\implementations\\modulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\implementations\\modulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\implementations\\lessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\implementations\\lessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\entities\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\entities\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\interfaces\\imodulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\interfaces\\imodulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\interfaces\\ilessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\interfaces\\ilessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|d:\\fullstackprojects\\online course managment system api\\online course managment system api\\repositories\\interfaces\\ienrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947107F-039F-F629-EFCF-1A3A307D83D2}|Online Course Managment System Api\\Online Course Managment System Api.csproj|solutionrelative:online course managment system api\\repositories\\interfaces\\ienrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "loginRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Auth\\loginRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Auth\\loginRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Auth\\loginRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Auth\\loginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:13:54.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Helpers\\JwtHelper.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:59:36.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModuleController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\ModuleController.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Controllers\\ModuleController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\ModuleController.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Controllers\\ModuleController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T05:03:32.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Mapper\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Mapper\\MappingProfile.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Mapper\\MappingProfile.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Mapper\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T10:12:57.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAmwHwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:10:49.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Auth\\LoginResponse.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Auth\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:43:22.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\appsettings.json",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\appsettings.json",
+              "RelativeToolTip": "Online Course Managment System Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-17T05:46:42.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateCourseRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Course\\CreateCourseRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Course\\CreateCourseRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Course\\CreateCourseRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Course\\CreateCourseRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:15:25.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwDsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:28:42.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T11:30:15.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:52:20.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Implementations\\UserService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAmwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T05:42:08.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260219093611_InitialCreate.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Migrations\\20260219093611_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Migrations\\20260219093611_InitialCreate.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Migrations\\20260219093611_InitialCreate.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Migrations\\20260219093611_InitialCreate.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:36:12.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:57:58.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LessonController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\LessonController.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Controllers\\LessonController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\LessonController.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Controllers\\LessonController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T05:48:34.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateUserRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Users\\CreateUserRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Users\\CreateUserRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Users\\CreateUserRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Users\\CreateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:42:06.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAhwBIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:12:59.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ModuleController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\ModuleController.cs",
+              "RelativeDocumentMoniker": "ModuleController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\ModuleController.cs",
+              "RelativeToolTip": "ModuleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:54:32.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Program.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Program.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Program.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Program.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAhwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:49:40.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "EnrollmentController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\EnrollmentController.cs",
+              "RelativeToolTip": "EnrollmentController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:54:14.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\CourseController.cs",
+              "RelativeDocumentMoniker": "CourseController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\CourseController.cs",
+              "RelativeToolTip": "CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:54:41.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LessonController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\LessonController.cs",
+              "RelativeDocumentMoniker": "LessonController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\LessonController.cs",
+              "RelativeToolTip": "LessonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:54:25.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\UsersController.cs",
+              "RelativeDocumentMoniker": "UsersController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\UsersController.cs",
+              "RelativeToolTip": "UsersController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:54:45.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Controllers\\EnrollmentController.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Controllers\\EnrollmentController.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Controllers\\EnrollmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:11:48.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateEnrollmentRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Enrollment\\CreateEnrollmentRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Enrollment\\CreateEnrollmentRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Enrollment\\CreateEnrollmentRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Enrollment\\CreateEnrollmentRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:04:30.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateLessonRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Lesson\\UpdateLessonRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Lesson\\UpdateLessonRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Lesson\\UpdateLessonRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Lesson\\UpdateLessonRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:00:40.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Entities\\Course.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Course.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T04:41:43.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Entities\\Enrollment.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Entities\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:04:29.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UpdateEnrollmentRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Enrollment\\UpdateEnrollmentRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Enrollment\\UpdateEnrollmentRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Enrollment\\UpdateEnrollmentRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Enrollment\\UpdateEnrollmentRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:07:57.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UpdateModuleRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Module\\UpdateModuleRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Module\\UpdateModuleRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Module\\UpdateModuleRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Module\\UpdateModuleRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:52:02.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CourseResponse.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Courses\\CourseResponse.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Courses\\CourseResponse.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Courses\\CourseResponse.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Courses\\CourseResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:48:20.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateModuleRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Module\\CreateModuleRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Module\\CreateModuleRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Module\\CreateModuleRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Module\\CreateModuleRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:47:21.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UpdateCourseRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Course\\UpdateCourseRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Course\\UpdateCourseRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Course\\UpdateCourseRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Course\\UpdateCourseRequestValidator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:33:39.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateUserRequestValidator.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Users\\UpdateUserRequestValidator.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Validators\\Users\\UpdateUserRequestValidator.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Validators\\Users\\UpdateUserRequestValidator.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Validators\\Users\\UpdateUserRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:07:47.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Online Course Managment System Api.csproj",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Online Course Managment System Api.csproj",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
+              "RelativeToolTip": "Online Course Managment System Api\\Online Course Managment System Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-18T08:22:13.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateCourseRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Courses\\UpdateCourseRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Courses\\UpdateCourseRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Courses\\UpdateCourseRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Courses\\UpdateCourseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T11:32:26.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ModuleService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\ModuleService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Implementations\\ModuleService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\ModuleService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Implementations\\ModuleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T06:40:06.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EnrollmentService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\EnrollmentService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Implementations\\EnrollmentService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\EnrollmentService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Implementations\\EnrollmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T07:17:21.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateUserRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Users\\UpdateUserRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Users\\UpdateUserRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Users\\UpdateUserRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Users\\UpdateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T10:05:16.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LessonService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\LessonService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Implementations\\LessonService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\LessonService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Implementations\\LessonService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T07:03:34.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\CourseService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Implementations\\CourseService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Implementations\\CourseService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Implementations\\CourseService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T06:07:24.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EnrollmentRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\EnrollmentRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Implementations\\EnrollmentRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\EnrollmentRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Implementations\\EnrollmentRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:12:41.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Implementations\\CourseRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\CourseRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Implementations\\CourseRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T06:57:33.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Interfaces\\ICourseRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\ICourseRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Interfaces\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T06:49:12.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Entities\\User.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\User.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T04:37:49.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IEnrollmentService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\IEnrollmentService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Interfaces\\IEnrollmentService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\IEnrollmentService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Interfaces\\IEnrollmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T05:18:14.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ILessonService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\ILessonService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Interfaces\\ILessonService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\ILessonService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Interfaces\\ILessonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T05:14:37.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IModuleService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\IModuleService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Interfaces\\IModuleService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\IModuleService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Interfaces\\IModuleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T05:09:52.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\ICourseService.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Services\\Interfaces\\ICourseService.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Services\\Interfaces\\ICourseService.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Services\\Interfaces\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T05:01:15.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Users\\UserResponse.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Users\\UserResponse.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Users\\UserResponse.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Users\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:44:44.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CreateCourseRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Courses\\CreateCourseRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Courses\\CreateCourseRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Courses\\CreateCourseRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Courses\\CreateCourseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:46:30.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UpdateEnrollmentRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Enrollments\\UpdateEnrollmentRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Enrollments\\UpdateEnrollmentRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Enrollments\\UpdateEnrollmentRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Enrollments\\UpdateEnrollmentRequest.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T10:05:24.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UpdateModuleRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Modules\\UpdateModuleRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Modules\\UpdateModuleRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Modules\\UpdateModuleRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Modules\\UpdateModuleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T10:04:59.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UpdateLessonRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Lessons\\UpdateLessonRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Lessons\\UpdateLessonRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Lessons\\UpdateLessonRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Lessons\\UpdateLessonRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T10:04:52.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "EnrollmentResponse.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Enrollments\\EnrollmentResponse.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Enrollments\\EnrollmentResponse.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Enrollments\\EnrollmentResponse.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Enrollments\\EnrollmentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:57:12.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CreateEnrollmentRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Enrollments\\CreateEnrollmentRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Enrollments\\CreateEnrollmentRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Enrollments\\CreateEnrollmentRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Enrollments\\CreateEnrollmentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:56:22.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LessonResponse.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Lessons\\LessonResponse.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Lessons\\LessonResponse.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Lessons\\LessonResponse.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Lessons\\LessonResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:54:35.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CreateLessonRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Lessons\\CreateLessonRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Lessons\\CreateLessonRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Lessons\\CreateLessonRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Lessons\\CreateLessonRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:52:58.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ModuleResponse.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Modules\\ModuleResponse.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Modules\\ModuleResponse.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Modules\\ModuleResponse.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Modules\\ModuleResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:51:46.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CreateModuleRequest.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Modules\\CreateModuleRequest.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\DTOs\\Modules\\CreateModuleRequest.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\DTOs\\Modules\\CreateModuleRequest.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\DTOs\\Modules\\CreateModuleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T09:50:30.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ModuleRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\ModuleRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Implementations\\ModuleRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\ModuleRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Implementations\\ModuleRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwEAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:56:12.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Lesson.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Lesson.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Entities\\Lesson.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Lesson.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Entities\\Lesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:02:17.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "LessonRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\LessonRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Implementations\\LessonRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Implementations\\LessonRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Implementations\\LessonRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:38:05.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Module.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Module.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Entities\\Module.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Entities\\Module.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Entities\\Module.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T04:56:46.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IModuleRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\IModuleRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Interfaces\\IModuleRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\IModuleRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Interfaces\\IModuleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:55:09.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T06:48:36.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ILessonRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\ILessonRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Interfaces\\ILessonRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\ILessonRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Interfaces\\ILessonRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:36:48.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IEnrollmentRepository.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:11:04.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20260217061502_InitialCreate.cs",
+              "DocumentMoniker": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Migrations\\20260217061502_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Online Course Managment System Api\\Migrations\\20260217061502_InitialCreate.cs",
+              "ToolTip": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Migrations\\20260217061502_InitialCreate.cs",
+              "RelativeToolTip": "Online Course Managment System Api\\Migrations\\20260217061502_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T06:15:03.313Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
