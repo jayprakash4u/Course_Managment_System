@@ -20,6 +20,7 @@ namespace Online_Course_Managment_System_Api.Controllers
         }
 
         [HttpGet]
+        [ResponseCache(Duration = 30)]
         public async Task<ActionResult<IEnumerable<LessonResponse>>> GetAllLessons()
         {
             _logger.LogInformation("Fetching all Lessons");
@@ -28,6 +29,7 @@ namespace Online_Course_Managment_System_Api.Controllers
         }
 
         [HttpGet("{id}")]
+        [ResponseCache(Duration = 30)]
         public async Task<ActionResult<LessonResponse>> GetLessonById(int id)
         {
             _logger.LogInformation("Fetching lessons with ID : {Id}", id);

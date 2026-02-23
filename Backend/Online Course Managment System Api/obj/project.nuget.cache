@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ciJfxcqwAaw=",
+  "dgSpecHash": "OvV8Sv/U46M=",
   "success": true,
-  "projectFilePath": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
+  "projectFilePath": "D:\\FullStackprojects\\Online Course Managment System Api\\Backend\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Jay Prakash Yadav\\.nuget\\packages\\automapper\\13.0.1\\automapper.13.0.1.nupkg.sha512",
     "C:\\Users\\Jay Prakash Yadav\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",

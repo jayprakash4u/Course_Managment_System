@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Online Course Managment System Api.csproj": {}
+    "D:\\FullStackprojects\\Online Course Managment System Api\\Backend\\Online Course Managment System Api\\Online Course Managment System Api.csproj": {}
   },
   "projects": {
-    "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Online Course Managment System Api.csproj": {
+    "D:\\FullStackprojects\\Online Course Managment System Api\\Backend\\Online Course Managment System Api\\Online Course Managment System Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
+        "projectUniqueName": "D:\\FullStackprojects\\Online Course Managment System Api\\Backend\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
         "projectName": "Online Course Managment System Api",
-        "projectPath": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
+        "projectPath": "D:\\FullStackprojects\\Online Course Managment System Api\\Backend\\Online Course Managment System Api\\Online Course Managment System Api.csproj",
         "packagesPath": "C:\\Users\\Jay Prakash Yadav\\.nuget\\packages\\",
-        "outputPath": "D:\\FullStackprojects\\Online Course Managment System Api\\Online Course Managment System Api\\obj\\",
+        "outputPath": "D:\\FullStackprojects\\Online Course Managment System Api\\Backend\\Online Course Managment System Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

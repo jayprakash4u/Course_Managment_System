@@ -20,6 +20,7 @@ namespace Online_Course_Managment_System_Api.Controllers
         }
         [HttpGet]
         [AllowAnonymous]
+        [ResponseCache(Duration = 60, VaryByHeader = "Accept")]
         public async Task<ActionResult<IEnumerable<ModuleResponse>>> GetAllModules()
         {
             _logger.LogInformation("Fetching all Modules");
@@ -29,6 +30,7 @@ namespace Online_Course_Managment_System_Api.Controllers
 
         [HttpGet("{id}")]
         [AllowAnonymous]
+        [ResponseCache(Duration = 60, VaryByHeader = "Accept")]
         public async Task<ActionResult<ModuleResponse>> GetModuleById(int id)
         {
             _logger.LogInformation("Fetching module with ID : {Id}", id);
@@ -43,6 +45,7 @@ namespace Online_Course_Managment_System_Api.Controllers
 
         [HttpGet("{id}/lessons")]
         [AllowAnonymous]
+        [ResponseCache(Duration = 60, VaryByHeader = "Accept")]
         public async Task<ActionResult<ModuleResponse>> GetModuleWithLessons(int id)
         {
             _logger.LogInformation("Fetching module with lessons. Module ID : {Id}", id);
@@ -66,6 +69,7 @@ namespace Online_Course_Managment_System_Api.Controllers
 
         [HttpGet("course/{courseId}")]
         [AllowAnonymous]
+        [ResponseCache(Duration = 60, VaryByHeader = "Accept")]
         public async Task<ActionResult<IEnumerable<ModuleResponse>>> GetModulesByCourse(int courseId)
         {
             _logger.LogInformation("Fetching modules for course ID : {courseId}", courseId);

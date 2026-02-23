@@ -2,6 +2,8 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
+using Microsoft.AspNetCore.RateLimiting;
+using Microsoft.AspNetCore.Mvc;
 using Online_Course_Managment_System_Api.Data;
 using Online_Course_Managment_System_Api.Mapper;
 using Online_Course_Managment_System_Api.Repositories.Implementations;
@@ -17,6 +19,8 @@ using Online_Course_Managment_System_Api.DTOs.Enrollments;
 using FluentValidation;
 using FluentValidation.AspNetCore;
 using Online_Course_Managment_System_Api.Helpers;
+using Online_Course_Managment_System_Api.Middleware;
+using Online_Course_Managment_System_Api.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -50,6 +54,8 @@ builder.Services.AddFluentValidationAutoValidation();
 builder.Services.AddValidatorsFromAssemblyContaining<CreateUserRequestValidator>();
 
 builder.Services.AddControllers();
+
+// Response Caching
 
 //=======================JWT Authentication=======================
 builder.Services.AddAuthentication(options =>
@@ -91,6 +97,12 @@ builder.Services.AddOpenApi();
 // Swagger configuration
 builder.Services.AddSwaggerGen();
 
+// Rate Limiting
+builder.Services.AddCustomRateLimiting(builder.Configuration);
+
+// Response Caching
+builder.Services.AddResponseCaching();
+
 var app = builder.Build();
 
 
@@ -103,10 +115,19 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+app.UseCorrelationId();
+// Temporarily disabled due to stream issues
+// app.UseMiddleware<RequestResponseLoggingMiddleware>();
+// app.UseMiddleware<LoggingMiddleware>();
+app.UseMiddleware<SecurityHeadersMiddleware>();
+app.UseMiddleware<ExceptionalHandlingMiddleware>();
+
 app.UseCors("AllowAll");
 
 app.UseAuthentication();
 app.UseAuthorization();
+app.UseRateLimiter();
+app.UseResponseCaching();
 
 app.MapControllers();
 
